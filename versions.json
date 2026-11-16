@@ -7,12 +7,12 @@
   },
   "patchers": {
     "ai": {
-      "version": "1.0.40",
-      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/patcher-ai-1.0.40/hook-ru-ai-1.0.40.zip"
+      "version": "1.0.50",
+      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/patcher-ai-1.0.50/hook-ru-ai-1.0.50.zip"
     },
     "hybrid": {
-      "version": "1.0.0",
-      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/patcher-manual-1.0.0/hook-ru-manual-1.0.0.zip"
+      "version": "1.0.5",
+      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/patcher-manual-1.0.5/hook-ru-manual-1.0.5.zip"
     }
   },
   "changelog": "Хук: общее ядро + отдельные паки перевода (Машинный / ручной).",
