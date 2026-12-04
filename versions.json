@@ -1,26 +1,57 @@
 {
-  "launcher_version": "1.5.0",
-  "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/1.5.0/launcher_1.5.0.zip",
+  "launcher_version": "1.5.5",
+  "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.5.zip",
+  "launcher_sha256": "5d61d072086d602ff82e5531340f659db31ed3533838bf27e12b53d8d8ea7ebe",
   "hook_runtime": {
     "version": "1.0.0",
-    "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/hook-runtime-1.0.0/hook-runtime-1.0.0.zip"
+    "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
+    "sha256": "b4060a77e54ae2ed0ac44da6c83468f0a93f03efc807bbec27134360ccec9ce8"
   },
   "patchers": {
     "ai": {
       "version": "1.0.50",
-      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/patcher-ai-1.0.50/hook-ru-ai-1.0.50.zip"
+      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.50.zip",
+      "sha256": "beb21d014398ebbd053cbef03a6122c1b92d1de8bbd95a70f8fd5dfa3d5b0d49"
     },
     "hybrid": {
       "version": "1.0.5",
-      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/patcher-manual-1.0.5/hook-ru-manual-1.0.5.zip"
+      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.5.zip",
+      "sha256": "ec2b67e1acdc5a836fc376d11fe076a782c92973aabc8c8fcc25ff7fcc8fdcc1"
     }
   },
-  "changelog": "Хук: общее ядро + отдельные паки перевода (Машинный / ручной).",
+  "story": {
+    "version": "1.1.0",
+    "game_version": "2.7.61",
+    "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-manual-1.1.0.zip",
+    "sha256": "89c0538a9b49297ef60edf4bf8bbfa0f0f17452ef1be33b3b79afaaf171a7fe9",
+    "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-hybrid-1.1.0.zip",
+    "hybrid_sha256": "e105d2498c5ed1dc6505e578ecf729d246229b905b0909928bea659bb64c6099"
+  },
+  "changelog": "Лаунчер 1.5.5: стори-перевод сюжета (ручной и гибридный паки), окно с описанием вариантов перевода.",
   "history": [
-    {"version": "1.4.8", "changes": "Хук: общее ядро + отдельные паки перевода (Машинный / ручной)."},
-    {"version": "1.4.1", "changes": "Установка мода нового формата: бэкап в Arknights_RU_backup; шрифт с кириллицей; вкладка Шрифты."},
-    {"version": "1.3.8", "changes": "Фикс удаления русификатора."},
-    {"version": "1.3.7", "changes": "Запуск игры без русификатора; чейнджлог у версии; фикс автозапуска."},
-    {"version": "1.3.6", "changes": "Обновлён дизайн, приближающий к CN клиенту; до конца рабочий ручной поиск игры. Добавлен Uninstall лаунчера."}
+    {
+      "version": "1.5.5",
+      "changes": "Стори-перевод: отдельные паки ручного и гибридного (ручной + машинный) перевода сюжета, установка и откат с бэкапом в Arknights_RU_backup. Окно с описанием вариантов перевода."
+    },
+    {
+      "version": "1.4.8",
+      "changes": "Хук: общее ядро + отдельные паки перевода (Машинный / ручной)."
+    },
+    {
+      "version": "1.4.1",
+      "changes": "Установка мода нового формата: бэкап в Arknights_RU_backup; шрифт с кириллицей; вкладка Шрифты."
+    },
+    {
+      "version": "1.3.8",
+      "changes": "Фикс удаления русификатора."
+    },
+    {
+      "version": "1.3.7",
+      "changes": "Запуск игры без русификатора; чейнджлог у версии; фикс автозапуска."
+    },
+    {
+      "version": "1.3.6",
+      "changes": "Обновлён дизайн, приближающий к CN клиенту; до конца рабочий ручной поиск игры. Добавлен Uninstall лаунчера."
+    }
   ]
 }
