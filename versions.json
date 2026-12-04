@@ -1,7 +1,7 @@
 {
   "launcher_version": "1.5.5",
   "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.5.zip",
-  "launcher_sha256": "5d61d072086d602ff82e5531340f659db31ed3533838bf27e12b53d8d8ea7ebe",
+  "launcher_sha256": "cc558557a846399dac5ff681363e7ab85aa6e1a1e0f3ce23289602d16963032e",
   "hook_runtime": {
     "version": "1.0.0",
     "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
@@ -14,9 +14,9 @@
       "sha256": "beb21d014398ebbd053cbef03a6122c1b92d1de8bbd95a70f8fd5dfa3d5b0d49"
     },
     "hybrid": {
-      "version": "1.0.5",
-      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.5.zip",
-      "sha256": "ec2b67e1acdc5a836fc376d11fe076a782c92973aabc8c8fcc25ff7fcc8fdcc1"
+      "version": "1.0.6",
+      "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.6.zip",
+      "sha256": "a881fc949af0b7e15b053a1ce7b32435bad04e02d5f72ce6a9899b1eb33d34c6"
     }
   },
   "story": {
