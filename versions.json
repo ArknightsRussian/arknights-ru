@@ -1,7 +1,7 @@
 {
-    "launcher_version":  "1.5.6",
-    "launcher_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.6.zip",
-    "launcher_sha256":  "131c210b0a037c37de333e83f433e38afc2a618c30720cf7f7f70621bbb8564f",
+    "launcher_version":  "1.5.7",
+    "launcher_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.7.zip",
+    "launcher_sha256":  "44458268f618647e3b708d6d69e4c26e385ea3f67a83543803776ecf53ed5849",
     "hook_runtime":  {
                          "version":  "1.0.0",
                          "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
@@ -19,8 +19,12 @@
                                     "sha256":  "f43fe0fe5682ff77c00c0a739b150f92ebb250bf120285bedf448af782837533"
                                 }
                  },
-    "changelog":  "Лаунчер 1.5.6: сюжет больше не подменяет списки ресурсов игры — клиент не перекачивает файлы хот-апдейта; удаление возвращает оригиналы.",
+    "changelog":  "Лаунчер 1.5.7: переключение варианта перевода больше не выглядит как обновление — у машинного и ручного паков свои линейки версий; кнопка предлагает «Переключиться».",
     "history":  [
+                    {
+                        "version":  "1.5.7",
+                        "changes":  "Смена варианта перевода — это переключение, а не обновление: версии машинного и ручного паков больше не сравниваются между собой. Кнопка установки в меню и настройках пишет «Переключиться», в разделе версий — «установлен другой вариант»."
+                    },
                     {
                         "version":  "1.5.6",
                         "changes":  "Стори-перевод правит размеры своих бандлов в списках ресурсов игрока вместо подмены hot_update_list.json/persistent_res_list.json — игра больше не перекачивает весь хот-апдейт. Удаление возвращает оригиналы даже при потерянном installed.json."
