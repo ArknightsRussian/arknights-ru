@@ -1,7 +1,7 @@
 {
-  "launcher_version": "1.5.5",
-  "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.5.zip",
-  "launcher_sha256": "cc558557a846399dac5ff681363e7ab85aa6e1a1e0f3ce23289602d16963032e",
+  "launcher_version": "1.5.6",
+  "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.6.zip",
+  "launcher_sha256": "6df919dc04d6d1e39098a2f05cbcaf2167b7e014da53ad795fa14c3cad5f7dfa",
   "hook_runtime": {
     "version": "1.0.0",
     "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
@@ -20,12 +20,12 @@
     }
   },
   "story": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "game_version": "2.7.61",
-    "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-manual-1.1.0.zip",
-    "sha256": "89c0538a9b49297ef60edf4bf8bbfa0f0f17452ef1be33b3b79afaaf171a7fe9",
-    "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-hybrid-1.1.0.zip",
-    "hybrid_sha256": "e105d2498c5ed1dc6505e578ecf729d246229b905b0909928bea659bb64c6099"
+    "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-manual-1.1.1.zip",
+    "sha256": "449efb010451a1dc7a314f464780ca5c074f0228b8cc640e50338f09f9091ee8",
+    "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-hybrid-1.1.1.zip",
+    "hybrid_sha256": "45d7902ce524e2e661d882afd3e3bfda12d6bce0e7e496d45cb987d7c170c5d8"
   },
   "changelog": "Лаунчер 1.5.5: стори-перевод сюжета (ручной и гибридный паки), окно с описанием вариантов перевода.",
   "history": [
