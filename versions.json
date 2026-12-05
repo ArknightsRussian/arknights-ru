@@ -9,14 +9,14 @@
                      },
     "patchers":  {
                      "ai":  {
-                                "version":  "1.0.50",
-                                "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.50.zip",
-                                "sha256":  "beb21d014398ebbd053cbef03a6122c1b92d1de8bbd95a70f8fd5dfa3d5b0d49"
+                                "version":  "1.0.51",
+                                "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.51.zip",
+                                "sha256":  "75290031cc4a4ea986006d260d4d68283653d0dfd175a6fe6539370143581322"
                             },
                      "hybrid":  {
-                                    "version":  "1.0.6",
-                                    "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.6.zip",
-                                    "sha256":  "a881fc949af0b7e15b053a1ce7b32435bad04e02d5f72ce6a9899b1eb33d34c6"
+                                    "version":  "1.0.7",
+                                    "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.7.zip",
+                                    "sha256":  "f43fe0fe5682ff77c00c0a739b150f92ebb250bf120285bedf448af782837533"
                                 }
                  },
     "changelog":  "Лаунчер 1.5.6: сюжет больше не подменяет списки ресурсов игры — клиент не перекачивает файлы хот-апдейта; удаление возвращает оригиналы.",
