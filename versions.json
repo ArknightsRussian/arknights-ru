@@ -1,7 +1,7 @@
 {
-    "launcher_version":  "1.5.7",
-    "launcher_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.7.zip",
-    "launcher_sha256":  "44458268f618647e3b708d6d69e4c26e385ea3f67a83543803776ecf53ed5849",
+    "launcher_version":  "1.5.8",
+    "launcher_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.8.zip",
+    "launcher_sha256":  "93097c2a5c91eef6b6c73b32df062ffcaf90a04be1da19613659f972d3f831b1",
     "hook_runtime":  {
                          "version":  "1.0.0",
                          "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
@@ -9,18 +9,22 @@
                      },
     "patchers":  {
                      "ai":  {
-                                "version":  "1.0.51",
-                                "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.51.zip",
-                                "sha256":  "75290031cc4a4ea986006d260d4d68283653d0dfd175a6fe6539370143581322"
+                                "version":  "1.0.52",
+                                "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.52.zip",
+                                "sha256":  "11cdefaf94bb74db5ea19238009856bb26a038592b73ec65db3efb4203c612f7"
                             },
                      "hybrid":  {
-                                    "version":  "1.0.7",
-                                    "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.7.zip",
-                                    "sha256":  "f43fe0fe5682ff77c00c0a739b150f92ebb250bf120285bedf448af782837533"
+                                    "version":  "1.0.8",
+                                    "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.8.zip",
+                                    "sha256":  "b316696eacdf1b2cdd065ac8d9fbd9d2660d64be28d6ca5d9492c2af1b2194c3"
                                 }
                  },
-    "changelog":  "Лаунчер 1.5.7: переключение варианта перевода больше не выглядит как обновление — у машинного и ручного паков свои линейки версий; кнопка предлагает «Переключиться».",
+    "changelog":  "Лаунчер 1.5.8: машинный перевод пересобран по свежему textmap игры — переведено 87,4% словаря вместо 44,6%; в ручном паке название навыка Thorn(s) больше не подменяется именем оперативника; у машинного варианта кнопка установки подписана «Машинный перевод».",
     "history":  [
+                    {
+                        "version":  "1.5.8",
+                        "changes":  "Машинный перевод собран по новому textmap игры с добором из прошлого перевода: 87,4% ключей словаря против 44,6%. Ручной пак: навык Thorn(s) сохраняет своё название, кнопка установки машинного пакета подписана «Машинный перевод»."
+                    },
                     {
                         "version":  "1.5.7",
                         "changes":  "Смена варианта перевода — это переключение, а не обновление: версии машинного и ручного паков больше не сравниваются между собой. Кнопка установки в меню и настройках пишет «Переключиться», в разделе версий — «установлен другой вариант»."
