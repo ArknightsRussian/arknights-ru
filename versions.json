@@ -4,18 +4,18 @@
     "launcher_sha256": "462c27dbbb2aaa64fb18837b03c47a46d799e1034ff03e64df77e4801d0683dc",
     "hook_runtime": {
         "version": "1.0.0",
-        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
+        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-runtime-1.0.0.zip",
         "sha256": "b4060a77e54ae2ed0ac44da6c83468f0a93f03efc807bbec27134360ccec9ce8"
     },
     "patchers": {
         "ai": {
             "version": "1.0.52",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.52.zip",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-ai-1.0.52.zip",
             "sha256": "11cdefaf94bb74db5ea19238009856bb26a038592b73ec65db3efb4203c612f7"
         },
         "hybrid": {
             "version": "1.0.8",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.8.zip",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-manual-1.0.8.zip",
             "sha256": "b316696eacdf1b2cdd065ac8d9fbd9d2660d64be28d6ca5d9492c2af1b2194c3"
         }
     },
@@ -65,9 +65,9 @@
     "story": {
         "version": "1.1.2",
         "game_version": "2.7.61",
-        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-manual-1.1.2.zip",
+        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/story-manual-1.1.2.zip",
         "sha256": "8577ce1b77b751f02262b4422dda4c22cd61bbb7b3898243a0f511a830972eaf",
-        "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-hybrid-1.1.2.zip",
+        "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/story-hybrid-1.1.2.zip",
         "hybrid_sha256": "c4242b6f8b5769d53ee2d6eb0a2a038f45f9b560941ada31946b9867655027e6"
     }
 }
