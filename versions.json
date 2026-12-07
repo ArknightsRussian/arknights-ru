@@ -55,11 +55,11 @@
                     }
                 ],
     "story":  {
-                  "version":  "1.1.1",
+                  "version":  "1.1.2",
                   "game_version":  "2.7.61",
-                  "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-manual-1.1.1.zip",
-                  "sha256":  "449efb010451a1dc7a314f464780ca5c074f0228b8cc640e50338f09f9091ee8",
-                  "hybrid_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/story-hybrid-1.1.1.zip",
-                  "hybrid_sha256":  "45d7902ce524e2e661d882afd3e3bfda12d6bce0e7e496d45cb987d7c170c5d8"
+                  "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-manual-1.1.2.zip",
+                  "sha256":  "8577ce1b77b751f02262b4422dda4c22cd61bbb7b3898243a0f511a830972eaf",
+                  "hybrid_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-hybrid-1.1.2.zip",
+                  "hybrid_sha256":  "c4242b6f8b5769d53ee2d6eb0a2a038f45f9b560941ada31946b9867655027e6"
               }
 }
