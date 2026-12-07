@@ -9,14 +9,14 @@
     },
     "patchers": {
         "ai": {
-            "version": "1.0.52",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-ai-1.0.52.zip",
-            "sha256": "11cdefaf94bb74db5ea19238009856bb26a038592b73ec65db3efb4203c612f7"
+            "version": "1.0.54",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-ai-1.0.54.zip",
+            "sha256": "f53a1857f7b251d69a5a53766534a3aa88c4a9e43bb7159e76a8091017638e2a"
         },
         "hybrid": {
-            "version": "1.0.8",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-manual-1.0.8.zip",
-            "sha256": "b316696eacdf1b2cdd065ac8d9fbd9d2660d64be28d6ca5d9492c2af1b2194c3"
+            "version": "1.0.9",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-manual-1.0.9.zip",
+            "sha256": "6d35795531f206a2158a6b5718902c35671e586db87a399f740f08ace822cfb6"
         }
     },
     "changelog": "Лаунчер 1.5.9: плашка «первичная установка русификатора» появляется только после установки ядра хука — обновление одного перевода больше не показывает «Подождите около минуты».",
