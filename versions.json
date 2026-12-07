@@ -9,9 +9,9 @@
     },
     "patchers": {
         "ai": {
-            "version": "1.0.54",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-ai-1.0.54.zip",
-            "sha256": "f53a1857f7b251d69a5a53766534a3aa88c4a9e43bb7159e76a8091017638e2a"
+            "version": "1.0.55",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/hook-ru-ai-1.0.55.zip",
+            "sha256": "b1954f838bd2a6ff1257fc263367a1aaeb119e040e6c09b5bdf47f47df1418fe"
         },
         "hybrid": {
             "version": "1.0.9",
