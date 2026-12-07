@@ -1,65 +1,73 @@
 {
-    "launcher_version":  "1.5.8",
-    "launcher_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/launcher_1.5.8.zip",
-    "launcher_sha256":  "93097c2a5c91eef6b6c73b32df062ffcaf90a04be1da19613659f972d3f831b1",
-    "hook_runtime":  {
-                         "version":  "1.0.0",
-                         "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
-                         "sha256":  "b4060a77e54ae2ed0ac44da6c83468f0a93f03efc807bbec27134360ccec9ce8"
-                     },
-    "patchers":  {
-                     "ai":  {
-                                "version":  "1.0.52",
-                                "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.52.zip",
-                                "sha256":  "11cdefaf94bb74db5ea19238009856bb26a038592b73ec65db3efb4203c612f7"
-                            },
-                     "hybrid":  {
-                                    "version":  "1.0.8",
-                                    "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.8.zip",
-                                    "sha256":  "b316696eacdf1b2cdd065ac8d9fbd9d2660d64be28d6ca5d9492c2af1b2194c3"
-                                }
-                 },
-    "changelog":  "Лаунчер 1.5.7: Смена варианта перевода — это переключение, а не обновление: версии машинного и ручного паков больше не сравниваются между собой. Кнопка установки в меню и настройках пишет «Переключиться», в разделе версий — «установлен другой вариант».",
-    "history":  [
-                    {
-                        "version":  "1.5.7",
-                        "changes":  "Смена варианта перевода — это переключение, а не обновление: версии машинного и ручного паков больше не сравниваются между собой. Кнопка установки в меню и настройках пишет «Переключиться», в разделе версий — «установлен другой вариант»."
-                    },
-                    {
-                        "version":  "1.5.6",
-                        "changes":  "Стори-перевод правит размеры своих бандлов в списках ресурсов игрока вместо подмены hot_update_list.json/persistent_res_list.json — игра больше не перекачивает весь хот-апдейт. Удаление возвращает оригиналы даже при потерянном installed.json."
-                    },
-                    {
-                        "version":  "1.5.5",
-                        "changes":  "Стори-перевод: отдельные паки ручного и гибридного (ручной + машинный) перевода сюжета, установка и откат с бэкапом в Arknights_RU_backup. Окно с описанием вариантов перевода."
-                    },
-                    {
-                        "version":  "1.4.8",
-                        "changes":  "Хук: общее ядро + отдельные паки перевода (Машинный / ручной)."
-                    },
-                    {
-                        "version":  "1.4.1",
-                        "changes":  "Установка мода нового формата: бэкап в Arknights_RU_backup; шрифт с кириллицей; вкладка Шрифты."
-                    },
-                    {
-                        "version":  "1.3.8",
-                        "changes":  "Фикс удаления русификатора."
-                    },
-                    {
-                        "version":  "1.3.7",
-                        "changes":  "Запуск игры без русификатора; чейнджлог у версии; фикс автозапуска."
-                    },
-                    {
-                        "version":  "1.3.6",
-                        "changes":  "Обновлён дизайн, приближающий к CN клиенту; до конца рабочий ручной поиск игры. Добавлен Uninstall лаунчера."
-                    }
-                ],
-    "story":  {
-                  "version":  "1.1.2",
-                  "game_version":  "2.7.61",
-                  "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-manual-1.1.2.zip",
-                  "sha256":  "8577ce1b77b751f02262b4422dda4c22cd61bbb7b3898243a0f511a830972eaf",
-                  "hybrid_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-hybrid-1.1.2.zip",
-                  "hybrid_sha256":  "c4242b6f8b5769d53ee2d6eb0a2a038f45f9b560941ada31946b9867655027e6"
-              }
+    "launcher_version": "1.5.9",
+    "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.9/launcher_1.5.9.zip",
+    "launcher_sha256": "462c27dbbb2aaa64fb18837b03c47a46d799e1034ff03e64df77e4801d0683dc",
+    "hook_runtime": {
+        "version": "1.0.0",
+        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-runtime-1.0.0.zip",
+        "sha256": "b4060a77e54ae2ed0ac44da6c83468f0a93f03efc807bbec27134360ccec9ce8"
+    },
+    "patchers": {
+        "ai": {
+            "version": "1.0.52",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-ai-1.0.52.zip",
+            "sha256": "11cdefaf94bb74db5ea19238009856bb26a038592b73ec65db3efb4203c612f7"
+        },
+        "hybrid": {
+            "version": "1.0.8",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.5.5/hook-ru-manual-1.0.8.zip",
+            "sha256": "b316696eacdf1b2cdd065ac8d9fbd9d2660d64be28d6ca5d9492c2af1b2194c3"
+        }
+    },
+    "changelog": "Лаунчер 1.5.9: плашка «первичная установка русификатора» появляется только после установки ядра хука — обновление одного перевода больше не показывает «Подождите около минуты».",
+    "history": [
+        {
+            "version": "1.5.9",
+            "changes": "Плашка первичной установки завязана на установку ядра хука, а не на любое обновление перевода: после обновления пака игра запускается сразу, без ложного «Подождите около минуты»."
+        },
+        {
+            "version": "1.5.8",
+            "changes": "Машинный перевод собран по новому textmap игры с добором из прошлого перевода: 87,4% ключей словаря против 44,6%. Ручной пак: навык Thorn(s) сохраняет своё название, кнопка установки машинного пакета подписана «Машинный перевод»."
+        },
+        {
+            "version": "1.5.7",
+            "changes": "Смена варианта перевода — это переключение, а не обновление: версии машинного и ручного паков больше не сравниваются между собой. Кнопка установки в меню и настройках пишет «Переключиться», в разделе версий — «установлен другой вариант»."
+        },
+        {
+            "version": "1.5.6",
+            "changes": "Стори-перевод правит размеры своих бандлов в списках ресурсов игрока вместо подмены hot_update_list.json/persistent_res_list.json — игра больше не перекачивает весь хот-апдейт. Удаление возвращает оригиналы даже при потерянном installed.json."
+        },
+        {
+            "version": "1.5.5",
+            "changes": "Стори-перевод: отдельные паки ручного и гибридного (ручной + машинный) перевода сюжета, установка и откат с бэкапом в Arknights_RU_backup. Окно с описанием вариантов перевода."
+        },
+        {
+            "version": "1.4.8",
+            "changes": "Хук: общее ядро + отдельные паки перевода (Машинный / ручной)."
+        },
+        {
+            "version": "1.4.1",
+            "changes": "Установка мода нового формата: бэкап в Arknights_RU_backup; шрифт с кириллицей; вкладка Шрифты."
+        },
+        {
+            "version": "1.3.8",
+            "changes": "Фикс удаления русификатора."
+        },
+        {
+            "version": "1.3.7",
+            "changes": "Запуск игры без русификатора; чейнджлог у версии; фикс автозапуска."
+        },
+        {
+            "version": "1.3.6",
+            "changes": "Обновлён дизайн, приближающий к CN клиенту; до конца рабочий ручной поиск игры. Добавлен Uninstall лаунчера."
+        }
+    ],
+    "story": {
+        "version": "1.1.2",
+        "game_version": "2.7.61",
+        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-manual-1.1.2.zip",
+        "sha256": "8577ce1b77b751f02262b4422dda4c22cd61bbb7b3898243a0f511a830972eaf",
+        "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/story-1.1.2/story-hybrid-1.1.2.zip",
+        "hybrid_sha256": "c4242b6f8b5769d53ee2d6eb0a2a038f45f9b560941ada31946b9867655027e6"
+    }
 }
