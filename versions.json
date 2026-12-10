@@ -1,7 +1,7 @@
 {
-    "launcher_version": "1.6.0",
-    "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/launcher_1.6.0.zip",
-    "launcher_sha256": "e4e761d443c401d65413bc8cbadc2afd5952f1c7af1f817390f336446bb35854",
+    "launcher_version": "1.6.1",
+    "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.1/launcher_1.6.1.zip",
+    "launcher_sha256": "361178e85d096539ba85f3a519b8d5e04a3cafab1e9594ee50a68be7dae301a2",
     "hook_runtime": {
         "version": "1.0.1",
         "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/hook-runtime-1.0.1.zip",
@@ -19,11 +19,15 @@
             "sha256": "c559b3de8807a41a1221abad8b07812296af02df0b195ce56ae56cd64003389a"
         }
     },
-    "changelog": "Лаунчер 1.6.0: обновлён дизайн — значки в шапке, кнопки Telegram и VK, окна настроек и описания перевода. Плашка первичной установки держится до появления окна игры.",
+    "changelog": "Лаунчер 1.6.1: плашка первичной установки закрывается, как только открылась игра, а не висит до таймера.",
     "history": [
         {
+            "version": "1.6.1",
+            "changes": "Плашка «Идёт первичная установка русификатора…» закрывается сразу, как только появилось окно игры, и не висит поверх игры до таймера."
+        },
+        {
             "version": "1.6.0",
-            "changes": "Обновлён дизайн лаунчера: значки шапки, кнопки Telegram и VK, окна настроек и описания вариантов перевода. Плашка первичной установки ждёт окно игры."
+            "changes": "Обновлён дизайн лаунчера: значки шапки, кнопки Telegram и VK, окна настроек и описания вариантов перевода. Плашка первичной установки ждёт окно игры до 180 секунд."
         },
         {
             "version": "1.5.9",
