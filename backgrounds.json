@@ -2,7 +2,7 @@
     "backgrounds": [
         {
             "id": "launcher-bg-a4d753bd",
-            "title": "Stars Don't Sleep",
+            "title": "Звёзды не спят",
             "url": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/f8/e3/f8e33fe0ab58021ddb93dff18c0dd923.png",
             "thumb": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/c3/35/c33511e513f4d570641ffc22ea469500.png",
             "sha256": "c92ce6e7235b240fb4fc598b8605d7e5770c956f7f5e3d69093d485c24d0dda5",
@@ -11,7 +11,7 @@
         },
         {
             "id": "launcher-bg-a519e85e",
-            "title": "「卫戍协议·规程·序列I」",
+            "title": "Протокол гарнизона · Серия I",
             "date": "2026-11-08",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a519e85e.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a519e85e.jpg",
@@ -19,7 +19,7 @@
         },
         {
             "id": "launcher-bg-f48b1fe7",
-            "title": "SideStory「时间啊，向前！」",
+            "title": "Время, вперёд!",
             "date": "2026-11-01",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f48b1fe7.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f48b1fe7.jpg",
@@ -27,7 +27,7 @@
         },
         {
             "id": "launcher-bg-87230f40",
-            "title": "集成战略「沉沦者的黑流树海」 内容拓展 · 一",
+            "title": "Море чёрных потоков павших: расширение 1",
             "date": "2026-10-15",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
@@ -35,7 +35,7 @@
         },
         {
             "id": "launcher-bg-a916b391",
-            "title": "SideStory「昨日海」",
+            "title": "Вчерашнее море",
             "date": "2026-10-09",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a916b391.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a916b391.jpg",
@@ -43,7 +43,7 @@
         },
         {
             "id": "launcher-bg-cdf34c98",
-            "title": "《明日方舟》×《女神异闻录３ Reload》联动",
+            "title": "Коллаб: Persona 3 Reload",
             "date": "2026-09-04",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-cdf34c98.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-cdf34c98.jpg",
@@ -51,7 +51,7 @@
         },
         {
             "id": "launcher-bg-aa9e15bb",
-            "title": "SideStory「直到大地变成一颗酸橙」",
+            "title": "Пока земля не станет лаймом",
             "date": "2026-08-01",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-aa9e15bb.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-aa9e15bb.jpg",
@@ -59,7 +59,7 @@
         },
         {
             "id": "launcher-bg-f9dafdbd",
-            "title": "集成战略「沉沦者的黑流树海」",
+            "title": "Море чёрных потоков павших",
             "date": "2026-07-20",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
@@ -67,7 +67,7 @@
         },
         {
             "id": "launcher-bg-772de455",
-            "title": "故事集「丛林症结」",
+            "title": "Узел джунглей",
             "date": "2026-07-12",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
@@ -75,7 +75,7 @@
         },
         {
             "id": "launcher-bg-776fef9e",
-            "title": "七周年庆典群像",
+            "title": "Семь лет: групповой портрет",
             "date": "2026-06-21",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-776fef9e.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-776fef9e.jpg",
@@ -83,7 +83,7 @@
         },
         {
             "id": "launcher-bg-4d92434b",
-            "title": "《明日方舟》×《怪物猎人》联动",
+            "title": "Коллаб: Monster Hunter",
             "date": "2026-05-29",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-4d92434b.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-4d92434b.jpg",
@@ -91,7 +91,7 @@
         },
         {
             "id": "launcher-bg-bd364007",
-            "title": "生息演算「重启锚点」",
+            "title": "Перезапуск якоря",
             "date": "2026-05-12",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-bd364007.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-bd364007.jpg",
@@ -99,7 +99,7 @@
         },
         {
             "id": "launcher-bg-8943bbc8",
-            "title": "主题曲EP17「相变临界」",
+            "title": "Критическая фаза (EP17)",
             "date": "2026-04-30",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-8943bbc8.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-8943bbc8.jpg",
@@ -107,7 +107,7 @@
         },
         {
             "id": "launcher-bg-e7c4244b",
-            "title": "SideStory「人们，我们」",
+            "title": "Люди, мы",
             "date": "2026-04-17",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-e7c4244b.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-e7c4244b.jpg",
@@ -115,7 +115,7 @@
         },
         {
             "id": "launcher-bg-06a0ea6c",
-            "title": "故事集「十字路口」·贝洛内",
+            "title": "Перекрёсток · Беллон",
             "date": "2026-03-12",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-06a0ea6c.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-06a0ea6c.jpg",
@@ -123,7 +123,7 @@
         },
         {
             "id": "launcher-bg-c7bfc0f9",
-            "title": "SideStory「辞岁行」",
+            "title": "Проводы года",
             "date": "2026-02-11",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-c7bfc0f9.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-c7bfc0f9.jpg",
@@ -131,7 +131,7 @@
         },
         {
             "id": "launcher-bg-46f614e0",
-            "title": "罗德岛通用群像",
+            "title": "Родос Айленд: общий портрет",
             "date": "2026-01-26",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-46f614e0.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-46f614e0.jpg",
