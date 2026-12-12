@@ -1,7 +1,7 @@
 {
-    "launcher_version": "1.6.1",
-    "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.1/launcher_1.6.1.zip",
-    "launcher_sha256": "361178e85d096539ba85f3a519b8d5e04a3cafab1e9594ee50a68be7dae301a2",
+    "launcher_version": "1.6.2",
+    "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.2/launcher_1.6.2.zip",
+    "launcher_sha256": "9ca8519f6a234f27e108aec769fa152c05f09a4ade29e97fc1da79200f5af740",
     "hook_runtime": {
         "version": "1.0.1",
         "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/hook-runtime-1.0.1.zip",
@@ -19,11 +19,19 @@
             "sha256": "c559b3de8807a41a1221abad8b07812296af02df0b195ce56ae56cd64003389a"
         }
     },
-    "changelog": "Лаунчер 1.6.0: Обновлён дизайн лаунчера: значки шапки, кнопки Telegram и VK, окна настроек и описания вариантов перевода. Плашка первичной установки ждёт окно игры.",
+    "changelog": "Лаунчер 1.6.2: фон можно выбрать из прошлых тем ивентов, у фона появилось видео.",
     "history": [
         {
+            "version": "1.6.2",
+            "changes": "Экран «Оформление»: 17 фонов — текущий ивент и прошлые темы с русскими названиями. Переключатель «картинка / видео» выезжает сверху. Логи пишутся в один файл за день."
+        },
+        {
+            "version": "1.6.1",
+            "changes": "Плашка «Идёт первичная установка русификатора…» закрывается сразу, как только появилось окно игры, и не висит поверх игры до таймера."
+        },
+        {
             "version": "1.6.0",
-            "changes": "Обновлён дизайн лаунчера: значки шапки, кнопки Telegram и VK, окна настроек и описания вариантов перевода. Плашка первичной установки ждёт окно игры."
+            "changes": "Обновлён дизайн лаунчера: значки шапки, кнопки Telegram и VK, окна настроек и описания вариантов перевода. Плашка первичной установки ждёт окно игры до 180 секунд."
         },
         {
             "version": "1.5.9",
