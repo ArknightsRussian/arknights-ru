@@ -1,0 +1,141 @@
+{
+    "backgrounds": [
+        {
+            "id": "launcher-bg-a4d753bd",
+            "title": "Stars Don't Sleep",
+            "url": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/f8/e3/f8e33fe0ab58021ddb93dff18c0dd923.png",
+            "thumb": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/c3/35/c33511e513f4d570641ffc22ea469500.png",
+            "sha256": "c92ce6e7235b240fb4fc598b8605d7e5770c956f7f5e3d69093d485c24d0dda5",
+            "video_url": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/cb/31/cb31af9ebfcfcc50f59db08b5d9d13e2.mp4",
+            "video_sha256": "149959ece0e660844df46cf8742d11b20d6e310978204755f8738459685934f2"
+        },
+        {
+            "id": "launcher-bg-a519e85e",
+            "title": "「卫戍协议·规程·序列I」",
+            "date": "2026-11-08",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a519e85e.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a519e85e.jpg",
+            "sha256": "71a3fb3c81f02bd0959666a882dd527fa2db67fe408fe1205b301bac785e0bed"
+        },
+        {
+            "id": "launcher-bg-f48b1fe7",
+            "title": "SideStory「时间啊，向前！」",
+            "date": "2026-11-01",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f48b1fe7.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f48b1fe7.jpg",
+            "sha256": "c7819241709d1b8a0d576cb7eb0e57a7e2bc06799e2132ce173216dd2dd09dd1"
+        },
+        {
+            "id": "launcher-bg-87230f40",
+            "title": "集成战略「沉沦者的黑流树海」 内容拓展 · 一",
+            "date": "2026-10-15",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
+            "sha256": "c586b8a01aec2c2bb259cdfd1e57b0b34020db18c1d001d18c6d47cdea566ead"
+        },
+        {
+            "id": "launcher-bg-a916b391",
+            "title": "SideStory「昨日海」",
+            "date": "2026-10-09",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a916b391.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a916b391.jpg",
+            "sha256": "524fbc7a17758e5f4aa842eff3aefee10183b873c3cf7c39ac5080fd0a9dc36f"
+        },
+        {
+            "id": "launcher-bg-cdf34c98",
+            "title": "《明日方舟》×《女神异闻录３ Reload》联动",
+            "date": "2026-09-04",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-cdf34c98.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-cdf34c98.jpg",
+            "sha256": "ae89b7035a00cee3bab1a78a6016ff10f223e2d9e1358c35c390bbbf2039a36a"
+        },
+        {
+            "id": "launcher-bg-aa9e15bb",
+            "title": "SideStory「直到大地变成一颗酸橙」",
+            "date": "2026-08-01",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-aa9e15bb.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-aa9e15bb.jpg",
+            "sha256": "da1ca77d3ca4e0bec216858fcb9606253727c51ab6c141ec22d47ae34753b41c"
+        },
+        {
+            "id": "launcher-bg-f9dafdbd",
+            "title": "集成战略「沉沦者的黑流树海」",
+            "date": "2026-07-20",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
+            "sha256": "351af87554945f886c50a0c8dc14e8b1aaad95680a67bf406c5b7ab19edbbdc9"
+        },
+        {
+            "id": "launcher-bg-772de455",
+            "title": "故事集「丛林症结」",
+            "date": "2026-07-12",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
+            "sha256": "8900151d4d9e5e23c4156dae8174ae8d03306c75d17c7fccb86df0172f3dfa14"
+        },
+        {
+            "id": "launcher-bg-776fef9e",
+            "title": "七周年庆典群像",
+            "date": "2026-06-21",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-776fef9e.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-776fef9e.jpg",
+            "sha256": "3f58fef53448cd7c9a4fcc979b6400c2ac7a382b2027df0c1ccc557774da322a"
+        },
+        {
+            "id": "launcher-bg-4d92434b",
+            "title": "《明日方舟》×《怪物猎人》联动",
+            "date": "2026-05-29",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-4d92434b.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-4d92434b.jpg",
+            "sha256": "eb73ce632bd8e4e99768e60be8ff591b8ef391038772da89a3c5c9877aaf2fb7"
+        },
+        {
+            "id": "launcher-bg-bd364007",
+            "title": "生息演算「重启锚点」",
+            "date": "2026-05-12",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-bd364007.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-bd364007.jpg",
+            "sha256": "6952fbb10b963bdd171e167aa5a2b893800974e75255315a28b03596fd419c7f"
+        },
+        {
+            "id": "launcher-bg-8943bbc8",
+            "title": "主题曲EP17「相变临界」",
+            "date": "2026-04-30",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-8943bbc8.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-8943bbc8.jpg",
+            "sha256": "3fc1d1bd8eb8382771a7385763909169a23ea3457f6c43c24fe09c651b91085f"
+        },
+        {
+            "id": "launcher-bg-e7c4244b",
+            "title": "SideStory「人们，我们」",
+            "date": "2026-04-17",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-e7c4244b.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-e7c4244b.jpg",
+            "sha256": "b54648c00b3d84d05f21b52121cc131c95071e51190bbdbbcadddd88c00d2831"
+        },
+        {
+            "id": "launcher-bg-06a0ea6c",
+            "title": "故事集「十字路口」·贝洛内",
+            "date": "2026-03-12",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-06a0ea6c.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-06a0ea6c.jpg",
+            "sha256": "6cad97de3b3e775b95aefe1fc9b7236c7898159028a58be185028ff5877b2798"
+        },
+        {
+            "id": "launcher-bg-c7bfc0f9",
+            "title": "SideStory「辞岁行」",
+            "date": "2026-02-11",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-c7bfc0f9.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-c7bfc0f9.jpg",
+            "sha256": "f9fd318e2216599e4c52f862f986b13039164f1688c0e8fcac619760a71e089b"
+        },
+        {
+            "id": "launcher-bg-46f614e0",
+            "title": "罗德岛通用群像",
+            "date": "2026-01-26",
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-46f614e0.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-46f614e0.jpg",
+            "sha256": "87c6daabe7dc59e9aaf89175c3f2dc65c4957ded09cbedb3d5ab8f2ca7f73a4a"
+        }
+    ]
+}
