@@ -2,7 +2,7 @@
     "backgrounds": [
         {
             "id": "launcher-bg-a4d753bd",
-            "title": "Звёзды не спят",
+            "title": "Звёзды никогда не спят",
             "url": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/f8/e3/f8e33fe0ab58021ddb93dff18c0dd923.png",
             "thumb": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/c3/35/c33511e513f4d570641ffc22ea469500.png",
             "sha256": "c92ce6e7235b240fb4fc598b8605d7e5770c956f7f5e3d69093d485c24d0dda5",
@@ -11,7 +11,7 @@
         },
         {
             "id": "launcher-bg-a519e85e",
-            "title": "Протокол гарнизона · Серия I",
+            "title": "Протокол «Крепость»",
             "date": "2026-11-08",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a519e85e.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-a519e85e.jpg",
@@ -19,7 +19,7 @@
         },
         {
             "id": "launcher-bg-f48b1fe7",
-            "title": "Время, вперёд!",
+            "title": "Время, в путь!",
             "date": "2026-11-01",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f48b1fe7.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-f48b1fe7.jpg",
@@ -27,7 +27,7 @@
         },
         {
             "id": "launcher-bg-87230f40",
-            "title": "Море чёрных потоков павших: расширение 1",
+            "title": "IS#7: Чёрный поток утопающих искателей – 2",
             "date": "2026-10-15",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-87230f40.jpg",
@@ -35,7 +35,7 @@
         },
         {
             "id": "launcher-bg-a916b391",
-            "title": "Вчерашнее море",
+            "title": "Ещё одна волна",
             "date": "2026-10-09",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a916b391.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-a916b391.jpg",
@@ -43,7 +43,7 @@
         },
         {
             "id": "launcher-bg-cdf34c98",
-            "title": "Коллаб: Persona 3 Reload",
+            "title": "Луна над водой | Коллаборация Arknights и Persona 3 Reload",
             "date": "2026-09-04",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-cdf34c98.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-cdf34c98.jpg",
@@ -51,7 +51,7 @@
         },
         {
             "id": "launcher-bg-aa9e15bb",
-            "title": "Пока земля не станет лаймом",
+            "title": "Пока земля не станет сочным апельсином",
             "date": "2026-08-01",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-aa9e15bb.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-aa9e15bb.jpg",
@@ -59,7 +59,7 @@
         },
         {
             "id": "launcher-bg-f9dafdbd",
-            "title": "Море чёрных потоков павших",
+            "title": "IS#7: Чёрный поток утопающих искателей – 1",
             "date": "2026-07-20",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-f9dafdbd.jpg",
@@ -67,7 +67,7 @@
         },
         {
             "id": "launcher-bg-772de455",
-            "title": "Узел джунглей",
+            "title": "Диагноз Боливара",
             "date": "2026-07-12",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-772de455.jpg",
@@ -75,7 +75,7 @@
         },
         {
             "id": "launcher-bg-776fef9e",
-            "title": "Семь лет: групповой портрет",
+            "title": "Седьмая годовщина",
             "date": "2026-06-21",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-776fef9e.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-776fef9e.jpg",
@@ -83,7 +83,7 @@
         },
         {
             "id": "launcher-bg-4d92434b",
-            "title": "Коллаб: Monster Hunter",
+            "title": "Мираж и Гром | Коллаборация Arknights и Monster Hunter",
             "date": "2026-05-29",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-4d92434b.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-4d92434b.jpg",
@@ -91,7 +91,7 @@
         },
         {
             "id": "launcher-bg-bd364007",
-            "title": "Перезапуск якоря",
+            "title": "RA#3: Перезапуск якоря",
             "date": "2026-05-12",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-bd364007.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-bd364007.jpg",
@@ -99,7 +99,7 @@
         },
         {
             "id": "launcher-bg-8943bbc8",
-            "title": "Критическая фаза (EP17)",
+            "title": "Эпизод 17: Переход в критическую фазу",
             "date": "2026-04-30",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-8943bbc8.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-8943bbc8.jpg",
@@ -107,7 +107,7 @@
         },
         {
             "id": "launcher-bg-e7c4244b",
-            "title": "Люди, мы",
+            "title": "Мы вместе",
             "date": "2026-04-17",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-e7c4244b.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-e7c4244b.jpg",
@@ -115,7 +115,7 @@
         },
         {
             "id": "launcher-bg-06a0ea6c",
-            "title": "Перекрёсток · Беллон",
+            "title": "Перепутье",
             "date": "2026-03-12",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-06a0ea6c.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-06a0ea6c.jpg",
