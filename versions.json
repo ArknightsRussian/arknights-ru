@@ -1,7 +1,7 @@
 {
     "launcher_version": "1.6.4",
     "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.4/launcher_1.6.4.zip",
-    "launcher_sha256": "db40162308cb6a1865b7c8b1b2fb3b46ea0fd1de8ff3e4512b78ff074b9053b8",
+    "launcher_sha256": "b43ace999b48d8dcfb1158e1d295d5c83a7ba2a2d4b4f5e27f6076e9d5434950",
     "hook_runtime": {
         "version": "1.0.1",
         "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/hook-runtime-1.0.1.zip",
