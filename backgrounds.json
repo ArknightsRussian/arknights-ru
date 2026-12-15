@@ -69,6 +69,8 @@
             "id": "launcher-bg-772de455",
             "title": "Диагноз Боливара",
             "date": "2026-07-12",
+            "global_start": "2026-12-17",
+            "global_end": "2026-12-27",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-772de455.jpg",
             "sha256": "8900151d4d9e5e23c4156dae8174ae8d03306c75d17c7fccb86df0172f3dfa14"
@@ -85,6 +87,8 @@
             "id": "launcher-bg-4d92434b",
             "title": "Мираж и Гром | Коллаборация Arknights и Monster Hunter",
             "date": "2026-05-29",
+            "global_start": "2026-11-16",
+            "global_end": "2026-11-30",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-4d92434b.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-4d92434b.jpg",
             "sha256": "eb73ce632bd8e4e99768e60be8ff591b8ef391038772da89a3c5c9877aaf2fb7"
@@ -101,6 +105,8 @@
             "id": "launcher-bg-8943bbc8",
             "title": "Эпизод 17: Переход в критическую фазу",
             "date": "2026-04-30",
+            "global_start": "2026-10-14",
+            "global_end": "2026-10-28",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-8943bbc8.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-8943bbc8.jpg",
             "sha256": "3fc1d1bd8eb8382771a7385763909169a23ea3457f6c43c24fe09c651b91085f"
@@ -109,6 +115,8 @@
             "id": "launcher-bg-e7c4244b",
             "title": "Мы вместе",
             "date": "2026-04-17",
+            "global_start": "2026-09-16",
+            "global_end": "2026-09-30",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-e7c4244b.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-e7c4244b.jpg",
             "sha256": "b54648c00b3d84d05f21b52121cc131c95071e51190bbdbbcadddd88c00d2831"
@@ -117,21 +125,25 @@
             "id": "launcher-bg-06a0ea6c",
             "title": "Перепутье",
             "date": "2026-03-12",
+            "global_start": "2026-08-13",
+            "global_end": "2026-08-20",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-06a0ea6c.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-06a0ea6c.jpg",
             "sha256": "6cad97de3b3e775b95aefe1fc9b7236c7898159028a58be185028ff5877b2798"
         },
         {
             "id": "launcher-bg-c7bfc0f9",
-            "title": "Первая из тысячи осеней",
+            "title": "Проводы года",
             "date": "2026-02-11",
+            "global_start": "2026-07-16",
+            "global_end": "2026-08-06",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-c7bfc0f9.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-c7bfc0f9.jpg",
             "sha256": "f9fd318e2216599e4c52f862f986b13039164f1688c0e8fcac619760a71e089b"
         },
         {
             "id": "launcher-bg-46f614e0",
-            "title": "Шестая годовщина",
+            "title": "Родос Айленд: общий портрет",
             "date": "2026-01-26",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-46f614e0.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-46f614e0.jpg",
