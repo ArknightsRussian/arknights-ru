@@ -3,20 +3,20 @@
     "launcher_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/launcher_1.6.6.zip",
     "launcher_sha256": "8200a30df8d7d6e6c509ac53e267044dc500491d8be8de6c7629df43a494382b",
     "hook_runtime": {
-        "version": "1.0.1",
-        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/hook-runtime-1.0.1.zip",
-        "sha256": "1c76286fae5326070e65a63d732ff7e3fddb79b55cd9c7cb123deadadc550ce6"
+        "version": "1.0.2",
+        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-runtime-1.0.2.zip",
+        "sha256": "eb0e4ee3e04a7850fc18fe67b60fb8e47638e9e46ac547d565e97218e5c55638"
     },
     "patchers": {
         "ai": {
-            "version": "1.0.74",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/hook-ru-ai-1.0.74.zip",
-            "sha256": "e4b41d1f3e22f8788849bc2152a2756c439a5794d8a2011a9d4899cdd6275a26"
+            "version": "1.0.75",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-ru-ai-1.0.75.zip",
+            "sha256": "00536222af0be7839c4dd7f3f82ee503bb00dbe2c45bd3a10d3a4e60be6ef5e9"
         },
         "hybrid": {
-            "version": "1.0.10",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/hook-ru-manual-1.0.10.zip",
-            "sha256": "c559b3de8807a41a1221abad8b07812296af02df0b195ce56ae56cd64003389a"
+            "version": "1.0.11",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-ru-manual-1.0.11.zip",
+            "sha256": "2d301ca8910db570eefeed06feb541a8524156336210c89749229791d5185405"
         }
     },
     "changelog": "Лаунчер 1.6.6: новая инструкция для Linux с копируемыми командами. Кнопка «Играть» стала аккуратнее. Загрузка теперь показывается в отдельной карточке с процентом, скоростью и примерным оставшимся временем. Фон в «Оформлении» скачивается с первого клика, а меню выбора картинки или видео плавно выезжает сверху.",
