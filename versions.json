@@ -9,14 +9,14 @@
     },
     "patchers": {
         "ai": {
-            "version": "1.0.76",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-ru-ai-1.0.76.zip",
-            "sha256": "efec463610a9e6d202bba72f211c73d056d7428971feb808147a4ccf02702753"
+            "version": "1.0.77",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-ru-ai-1.0.77.zip",
+            "sha256": "38676310915e635667ad5451094199a360ae871bbda30b2a9a80c04bb0f1ec3b"
         },
         "hybrid": {
-            "version": "1.0.11",
-            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-ru-manual-1.0.11.zip",
-            "sha256": "2d301ca8910db570eefeed06feb541a8524156336210c89749229791d5185405"
+            "version": "1.0.12",
+            "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/hook-ru-manual-1.0.12.zip",
+            "sha256": "35bc405d6d617a81e14037820538138356bd8dd52d42458653656a2a9067208c"
         }
     },
     "changelog": "Лаунчер 1.6.6: новая инструкция для Linux с копируемыми командами. Кнопка «Играть» стала аккуратнее. Загрузка теперь показывается в отдельной карточке с процентом, скоростью и примерным оставшимся временем. Фон в «Оформлении» скачивается с первого клика, а меню выбора картинки или видео плавно выезжает сверху.",
@@ -91,11 +91,11 @@
         }
     ],
     "story": {
-        "version": "1.1.4",
-        "game_version": "2.7.61",
-        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/story-manual-1.1.4.zip",
-        "sha256": "b903a94c8b51fe069d48fade791da6f1329991d2fd58fd425cba974d5a19c324",
-        "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.0/story-hybrid-1.1.4.zip",
-        "hybrid_sha256": "e1eb0c6102432745899cc69001bd7029004b75f1290811f95355c87f5b02bdf9"
+        "version": "1.1.9",
+        "game_version": "043.0.0",
+        "url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/story-manual-1.1.9.zip",
+        "sha256": "c59832447391c4578aaaf7bdeaa6f1af0b071362da35366a060acae75d4c118b",
+        "hybrid_url": "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/story-hybrid-1.1.9.zip",
+        "hybrid_sha256": "c4263a6e691d1adf272366a872272975b605efa7b30f8583e35697581bf2676f"
     }
 }
