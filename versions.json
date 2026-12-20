@@ -104,6 +104,6 @@
                   "url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/story-manual-1.1.10.zip",
                   "sha256":  "f39d16cc99bb3c548676503933aacbafc158502a05fed5bd04882a3759ca4838",
                   "hybrid_url":  "https://github.com/ArknightsRussian/arknights-ru/releases/download/v1.6.6/story-hybrid-1.1.10.zip",
-                  "hybrid_sha256":  "f39d16cc99bb3c548676503933aacbafc158502a05fed5bd04882a3759ca4838"
+                          "hybrid_sha256": "634380dca23042a77ccdc9fef2fa5cee9d86c860eec862b3a4c137ccdc69d384"
               }
 }
