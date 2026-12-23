@@ -28,7 +28,9 @@
         {
             "id": "launcher-bg-87230f40",
             "title": "IS#7: Чёрный поток утопающих искателей – 2",
-            "date": "2026-12-17",
+            "date": "2026-07-17",
+            "global_start": "2027-01-06",
+            "global_end": "2027-06-30",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-87230f40.jpg",
             "sha256": "c586b8a01aec2c2bb259cdfd1e57b0b34020db18c1d001d18c6d47cdea566ead"
@@ -61,6 +63,8 @@
             "id": "launcher-bg-f9dafdbd",
             "title": "IS#7: Чёрный поток утопающих искателей – 1",
             "date": "2026-07-20",
+            "global_start": "2026-12-23",
+            "global_end": "2027-01-05",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-f9dafdbd.jpg",
             "sha256": "351af87554945f886c50a0c8dc14e8b1aaad95680a67bf406c5b7ab19edbbdc9"
