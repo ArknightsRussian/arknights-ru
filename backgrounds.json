@@ -3,6 +3,8 @@
         {
             "id": "launcher-bg-a4d753bd",
             "title": "Звёзды никогда не спят",
+            "global_start": "2027-05-18",
+            "global_end": "2027-06-01",
             "url": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/f8/e3/f8e33fe0ab58021ddb93dff18c0dd923.png",
             "thumb": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/c3/35/c33511e513f4d570641ffc22ea469500.png",
             "sha256": "c92ce6e7235b240fb4fc598b8605d7e5770c956f7f5e3d69093d485c24d0dda5",
@@ -13,6 +15,8 @@
             "id": "launcher-bg-a519e85e",
             "title": "Протокол «Крепость»",
             "date": "2026-11-08",
+            "global_start": "2027-04-24",
+            "global_end": "2027-05-20",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a519e85e.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-a519e85e.jpg",
             "sha256": "71a3fb3c81f02bd0959666a882dd527fa2db67fe408fe1205b301bac785e0bed"
@@ -21,6 +25,8 @@
             "id": "launcher-bg-f48b1fe7",
             "title": "Время, в путь!",
             "date": "2026-11-01",
+            "global_start": "2027-04-17",
+            "global_end": "2027-05-08",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f48b1fe7.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-f48b1fe7.jpg",
             "sha256": "c7819241709d1b8a0d576cb7eb0e57a7e2bc06799e2132ce173216dd2dd09dd1"
@@ -28,9 +34,9 @@
         {
             "id": "launcher-bg-87230f40",
             "title": "IS#7: Чёрный поток утопающих искателей – 2",
-            "date": "2026-07-17",
-            "global_start": "2027-01-06",
-            "global_end": "2027-06-30",
+            "date": "2026-12-17",
+            "global_start": "2027-05-17",
+            "global_end": "2027-12-31",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-87230f40.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-87230f40.jpg",
             "sha256": "c586b8a01aec2c2bb259cdfd1e57b0b34020db18c1d001d18c6d47cdea566ead"
@@ -39,6 +45,8 @@
             "id": "launcher-bg-a916b391",
             "title": "Ещё одна волна",
             "date": "2026-10-09",
+            "global_start": "2027-03-25",
+            "global_end": "2027-04-08",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-a916b391.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-a916b391.jpg",
             "sha256": "524fbc7a17758e5f4aa842eff3aefee10183b873c3cf7c39ac5080fd0a9dc36f"
@@ -47,6 +55,8 @@
             "id": "launcher-bg-cdf34c98",
             "title": "Луна над водой | Коллаборация Arknights и Persona 3 Reload",
             "date": "2026-09-04",
+            "global_start": "2027-02-18",
+            "global_end": "2027-03-04",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-cdf34c98.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-cdf34c98.jpg",
             "sha256": "ae89b7035a00cee3bab1a78a6016ff10f223e2d9e1358c35c390bbbf2039a36a"
@@ -55,6 +65,8 @@
             "id": "launcher-bg-aa9e15bb",
             "title": "Пока земля не станет сочным апельсином",
             "date": "2026-08-01",
+            "global_start": "2027-01-15",
+            "global_end": "2027-02-05",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-aa9e15bb.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-aa9e15bb.jpg",
             "sha256": "da1ca77d3ca4e0bec216858fcb9606253727c51ab6c141ec22d47ae34753b41c"
@@ -64,7 +76,7 @@
             "title": "IS#7: Чёрный поток утопающих искателей – 1",
             "date": "2026-07-20",
             "global_start": "2026-12-23",
-            "global_end": "2027-01-05",
+            "global_end": "2027-05-16",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-f9dafdbd.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-f9dafdbd.jpg",
             "sha256": "351af87554945f886c50a0c8dc14e8b1aaad95680a67bf406c5b7ab19edbbdc9"
@@ -74,7 +86,7 @@
             "title": "Диагноз Боливара",
             "date": "2026-07-12",
             "global_start": "2026-12-17",
-            "global_end": "2026-12-27",
+            "global_end": "2026-12-24",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-772de455.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-772de455.jpg",
             "sha256": "8900151d4d9e5e23c4156dae8174ae8d03306c75d17c7fccb86df0172f3dfa14"
@@ -83,6 +95,8 @@
             "id": "launcher-bg-776fef9e",
             "title": "Седьмая годовщина",
             "date": "2026-06-21",
+            "global_start": "2027-01-16",
+            "global_end": "2027-02-05",
             "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-776fef9e.jpg",
             "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-776fef9e.jpg",
             "sha256": "3f58fef53448cd7c9a4fcc979b6400c2ac7a382b2027df0c1ccc557774da322a"
