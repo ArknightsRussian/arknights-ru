@@ -172,9 +172,9 @@
             "title": "День рождение Амии",
             "global_start": "2027-06-02",
             "global_end": "2027-06-09",
-            "url": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/a3/5e/a35eaa6ad9c85951efb652035f6c368c.png",
-            "thumb": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/a3/5e/a35eaa6ad9c85951efb652035f6c368c.png",
-            "sha256": "3fd67cfb38fe385978d6c2dcbfd4083bcbc1fb1b1ff43b66c8e482324e21a3f7"
+            "url": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/launcher-bg-32e055c7.jpg",
+            "thumb": "https://raw.githubusercontent.com/ArknightsRussian/arknights-ru/main/backgrounds/thumbs/launcher-bg-32e055c7.jpg",
+            "sha256": "ee8d43e45a1bb9d807c1074aa44f2cceadc663e410096f8109c85965cc0437df"
         }
     ]
 }
